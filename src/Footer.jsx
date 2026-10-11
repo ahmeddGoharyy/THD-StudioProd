@@ -159,7 +159,7 @@ export default function Footer() {
             <p className="font-poppins text-sm tracking-[0.15em] text-white">
               Powered by{' '}
               <a
-                href="https://nilebyte.info/"
+                href="https://nilebyte.net"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold transition-colors duration-300 hover:opacity-80"
